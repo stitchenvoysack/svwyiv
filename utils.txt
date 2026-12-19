@@ -1,0 +1,19 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+
+# Virtual env
+
+SETUP
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -U pip pip-tools
+
+---
+
+pip-compile --upgrade
+pip-sync
+
+---
+
+
+# install libraries from requirements file
+pip install -r requirements.txt
